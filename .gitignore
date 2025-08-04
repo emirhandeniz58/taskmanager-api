@@ -1,0 +1,36 @@
+# === Java compiled files ===
+*.class
+*.log
+
+# === Maven build directory ===
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# === IDE files ===
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse / Spring Tool Suite
+.project
+.classpath
+.settings/
+.apt_generated/
+.springBeans/
+.sts4-cache/
+
+# NetBeans
+nbbuild/
+nbdist/
+.nb-gradle/
+nbproject/private/
+
+# VS Code
+.vscode/
+
+# === System files ===
+.DS_Store
+
+# === Build folders (for safety) ===
+build/
